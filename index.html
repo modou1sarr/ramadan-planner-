@@ -1,877 +1,1153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Ramadan Planner — 30 Days of Special Worship</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --navy: #0a1628;
-      --deep-blue: #102040;
-      --royal-blue: #1a3a6e;
-      --blue: #2563eb;
-      --sky: #3b82f6;
-      --gold: #d4a017;
-      --gold-light: #f5d060;
-      --gold-glow: #fbbf2440;
-      --cream: #fef9ef;
-      --sand: #f5f0e3;
-      --text: #1a1a2e;
-      --text-light: #5a5a7a;
-      --white: #ffffff;
-      --green: #059669;
-      --green-light: #d1fae5;
-      --red: #dc2626;
-      --red-light: #fee2e2;
-      --border: #e2ddd0;
-      --card-bg: #ffffffee;
-      --radius: 12px;
-      --shadow: 0 4px 24px rgba(10, 22, 40, 0.08);
-      --shadow-lg: 0 8px 40px rgba(10, 22, 40, 0.12);
-    }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Ramadan Planner — 30 Days of Special Worship</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #0a1628;
+        --deep-blue: #102040;
+        --royal-blue: #1a3a6e;
+        --blue: #2563eb;
+        --sky: #3b82f6;
+        --gold: #d4a017;
+        --gold-light: #f5d060;
+        --gold-glow: #fbbf2440;
+        --cream: #fef9ef;
+        --sand: #f5f0e3;
+        --text: #1a1a2e;
+        --text-light: #5a5a7a;
+        --white: #ffffff;
+        --green: #059669;
+        --green-light: #d1fae5;
+        --red: #dc2626;
+        --red-light: #fee2e2;
+        --border: #e2ddd0;
+        --card-bg: #ffffffee;
+        --radius: 12px;
+        --shadow: 0 4px 24px rgba(10, 22, 40, 0.08);
+        --shadow-lg: 0 8px 40px rgba(10, 22, 40, 0.12);
+      }
 
-    body {
-      font-family: 'Outfit', sans-serif;
-      background: var(--cream);
-      color: var(--text);
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-    /* ===== HERO ===== */
-    .hero {
-      background: linear-gradient(175deg, var(--navy) 0%, var(--deep-blue) 40%, var(--royal-blue) 70%, var(--blue) 100%);
-      padding: 60px 20px 80px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
+      body {
+        font-family: "Outfit", sans-serif;
+        background: var(--cream);
+        color: var(--text);
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
 
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background:
-        radial-gradient(2px 2px at 10% 20%, var(--gold-light) 50%, transparent 100%),
-        radial-gradient(2px 2px at 30% 60%, var(--gold-light) 50%, transparent 100%),
-        radial-gradient(1.5px 1.5px at 50% 10%, var(--gold-light) 50%, transparent 100%),
-        radial-gradient(2px 2px at 70% 40%, var(--gold-light) 50%, transparent 100%),
-        radial-gradient(1.5px 1.5px at 85% 70%, var(--gold-light) 50%, transparent 100%),
-        radial-gradient(1px 1px at 20% 80%, var(--gold-light) 50%, transparent 100%),
-        radial-gradient(1px 1px at 90% 15%, var(--gold-light) 50%, transparent 100%);
-      opacity: 0.6;
-      animation: twinkle 4s ease-in-out infinite alternate;
-    }
+      /* ===== HERO ===== */
+      .hero {
+        background: linear-gradient(
+          175deg,
+          var(--navy) 0%,
+          var(--deep-blue) 40%,
+          var(--royal-blue) 70%,
+          var(--blue) 100%
+        );
+        padding: 60px 20px 80px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
 
-    @keyframes twinkle {
-      0% { opacity: 0.4; }
-      100% { opacity: 0.8; }
-    }
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background:
+          radial-gradient(
+            2px 2px at 10% 20%,
+            var(--gold-light) 50%,
+            transparent 100%
+          ),
+          radial-gradient(
+            2px 2px at 30% 60%,
+            var(--gold-light) 50%,
+            transparent 100%
+          ),
+          radial-gradient(
+            1.5px 1.5px at 50% 10%,
+            var(--gold-light) 50%,
+            transparent 100%
+          ),
+          radial-gradient(
+            2px 2px at 70% 40%,
+            var(--gold-light) 50%,
+            transparent 100%
+          ),
+          radial-gradient(
+            1.5px 1.5px at 85% 70%,
+            var(--gold-light) 50%,
+            transparent 100%
+          ),
+          radial-gradient(
+            1px 1px at 20% 80%,
+            var(--gold-light) 50%,
+            transparent 100%
+          ),
+          radial-gradient(
+            1px 1px at 90% 15%,
+            var(--gold-light) 50%,
+            transparent 100%
+          );
+        opacity: 0.6;
+        animation: twinkle 4s ease-in-out infinite alternate;
+      }
 
-    .hero-content { position: relative; z-index: 1; }
+      @keyframes twinkle {
+        0% {
+          opacity: 0.4;
+        }
+        100% {
+          opacity: 0.8;
+        }
+      }
 
-    .crescent {
-      width: 60px; height: 60px;
-      margin: 0 auto 20px;
-      position: relative;
-    }
-    .crescent::before {
-      content: '☪';
-      font-size: 48px;
-      color: var(--gold);
-      filter: drop-shadow(0 0 20px var(--gold-glow));
-    }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
 
-    .hero h1 {
-      font-family: 'Amiri', serif;
-      font-size: clamp(2.2rem, 6vw, 3.8rem);
-      color: var(--white);
-      font-weight: 700;
-      margin-bottom: 8px;
-      text-shadow: 0 2px 20px rgba(0,0,0,0.3);
-    }
+      .crescent {
+        width: 60px;
+        height: 60px;
+        margin: 0 auto 20px;
+        position: relative;
+      }
+      .crescent::before {
+        content: "☪";
+        font-size: 48px;
+        color: var(--gold);
+        filter: drop-shadow(0 0 20px var(--gold-glow));
+      }
 
-    .hero p {
-      font-family: 'Amiri', serif;
-      font-size: clamp(1rem, 2.5vw, 1.4rem);
-      color: var(--gold-light);
-      font-style: italic;
-      margin-bottom: 6px;
-    }
+      .hero h1 {
+        font-family: "Amiri", serif;
+        font-size: clamp(2.2rem, 6vw, 3.8rem);
+        color: var(--white);
+        font-weight: 700;
+        margin-bottom: 8px;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+      }
 
-    .hero .subtitle {
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.85rem;
-      color: rgba(255,255,255,0.5);
-      font-style: normal;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
+      .hero p {
+        font-family: "Amiri", serif;
+        font-size: clamp(1rem, 2.5vw, 1.4rem);
+        color: var(--gold-light);
+        font-style: italic;
+        margin-bottom: 6px;
+      }
 
-    /* Mosque silhouette */
-    .mosque-silhouette {
-      position: absolute;
-      bottom: 0;
-      left: 0; right: 0;
-      height: 80px;
-      background: var(--cream);
-      clip-path: polygon(
-        0% 100%, 0% 60%,
-        3% 55%, 5% 30%, 7% 55%,
-        12% 50%, 14% 20%, 15% 10%, 16% 20%, 18% 50%,
-        25% 45%, 28% 25%, 30% 15%, 32% 25%, 35% 45%,
-        40% 55%, 42% 40%, 44% 20%, 45% 8%, 46% 20%, 48% 40%, 50% 55%,
-        55% 50%, 57% 35%, 59% 50%,
-        65% 45%, 68% 25%, 70% 12%, 72% 25%, 75% 45%,
-        80% 55%, 82% 40%, 84% 55%,
-        88% 50%, 90% 30%, 92% 50%,
-        95% 55%, 97% 45%, 100% 60%, 100% 100%
-      );
-    }
+      .hero .subtitle {
+        font-family: "Outfit", sans-serif;
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.5);
+        font-style: normal;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
 
-    /* ===== NAVIGATION ===== */
-    .nav {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 20px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
+      /* Mosque silhouette */
+      .mosque-silhouette {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 80px;
+        background: var(--cream);
+        clip-path: polygon(
+          0% 100%,
+          0% 60%,
+          3% 55%,
+          5% 30%,
+          7% 55%,
+          12% 50%,
+          14% 20%,
+          15% 10%,
+          16% 20%,
+          18% 50%,
+          25% 45%,
+          28% 25%,
+          30% 15%,
+          32% 25%,
+          35% 45%,
+          40% 55%,
+          42% 40%,
+          44% 20%,
+          45% 8%,
+          46% 20%,
+          48% 40%,
+          50% 55%,
+          55% 50%,
+          57% 35%,
+          59% 50%,
+          65% 45%,
+          68% 25%,
+          70% 12%,
+          72% 25%,
+          75% 45%,
+          80% 55%,
+          82% 40%,
+          84% 55%,
+          88% 50%,
+          90% 30%,
+          92% 50%,
+          95% 55%,
+          97% 45%,
+          100% 60%,
+          100% 100%
+        );
+      }
 
-    .nav-inner {
-      max-width: 900px;
-      margin: 0 auto;
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-      padding: 4px 0;
-    }
-    .nav-inner::-webkit-scrollbar { display: none; }
+      /* ===== NAVIGATION ===== */
+      .nav {
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        padding: 12px 20px;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      }
 
-    .nav-btn {
-      flex-shrink: 0;
-      padding: 8px 16px;
-      border: 1.5px solid var(--border);
-      border-radius: 100px;
-      background: var(--white);
-      color: var(--text-light);
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s;
-      white-space: nowrap;
-    }
-    .nav-btn:hover {
-      border-color: var(--gold);
-      color: var(--gold);
-    }
-    .nav-btn.active {
-      background: linear-gradient(135deg, var(--deep-blue), var(--royal-blue));
-      color: var(--white);
-      border-color: transparent;
-    }
+      .nav-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding: 4px 0;
+      }
+      .nav-inner::-webkit-scrollbar {
+        display: none;
+      }
 
-    /* ===== MAIN CONTAINER ===== */
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 30px 20px 60px;
-    }
+      .nav-btn {
+        flex-shrink: 0;
+        padding: 8px 16px;
+        border: 1.5px solid var(--border);
+        border-radius: 100px;
+        background: var(--white);
+        color: var(--text-light);
+        font-family: "Outfit", sans-serif;
+        font-size: 0.85rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s;
+        white-space: nowrap;
+      }
+      .nav-btn:hover {
+        border-color: var(--gold);
+        color: var(--gold);
+      }
+      .nav-btn.active {
+        background: linear-gradient(
+          135deg,
+          var(--deep-blue),
+          var(--royal-blue)
+        );
+        color: var(--white);
+        border-color: transparent;
+      }
 
-    /* ===== SECTIONS (pages) ===== */
-    .section { display: none; animation: fadeIn 0.3s ease; }
-    .section.active { display: block; }
+      /* ===== MAIN CONTAINER ===== */
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 30px 20px 60px;
+      }
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+      /* ===== SECTIONS (pages) ===== */
+      .section {
+        display: none;
+        animation: fadeIn 0.3s ease;
+      }
+      .section.active {
+        display: block;
+      }
 
-    /* ===== GOALS PAGE ===== */
-    .goals-card {
-      background: var(--card-bg);
-      border-radius: var(--radius);
-      padding: 40px 32px;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--border);
-    }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
 
-    .section-title {
-      font-family: 'Amiri', serif;
-      font-size: 1.8rem;
-      color: var(--deep-blue);
-      margin-bottom: 4px;
-    }
+      /* ===== GOALS PAGE ===== */
+      .goals-card {
+        background: var(--card-bg);
+        border-radius: var(--radius);
+        padding: 40px 32px;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--border);
+      }
 
-    .section-subtitle {
-      color: var(--text-light);
-      font-size: 0.9rem;
-      margin-bottom: 28px;
-    }
+      .section-title {
+        font-family: "Amiri", serif;
+        font-size: 1.8rem;
+        color: var(--deep-blue);
+        margin-bottom: 4px;
+      }
 
-    .goal-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      margin-bottom: 20px;
-    }
+      .section-subtitle {
+        color: var(--text-light);
+        font-size: 0.9rem;
+        margin-bottom: 28px;
+      }
 
-    .goal-number {
-      flex-shrink: 0;
-      width: 36px;
-      height: 36px;
-      background: linear-gradient(135deg, var(--gold), var(--gold-light));
-      color: var(--deep-blue);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.9rem;
-      margin-top: 6px;
-    }
+      .goal-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
 
-    .goal-input {
-      flex: 1;
-      padding: 12px 16px;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 1rem;
-      color: var(--text);
-      background: var(--sand);
-      transition: border-color 0.2s;
-      resize: none;
-      min-height: 48px;
-    }
-    .goal-input:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: var(--white);
-    }
+      .goal-number {
+        flex-shrink: 0;
+        width: 36px;
+        height: 36px;
+        background: linear-gradient(135deg, var(--gold), var(--gold-light));
+        color: var(--deep-blue);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.9rem;
+        margin-top: 6px;
+      }
 
-    /* ===== EMAAN STATE ===== */
-    .emaan-textarea {
-      width: 100%;
-      min-height: 200px;
-      padding: 20px;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 1rem;
-      color: var(--text);
-      background: var(--sand);
-      line-height: 1.8;
-      transition: border-color 0.2s;
-      resize: vertical;
-    }
-    .emaan-textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: var(--white);
-    }
+      .goal-input {
+        flex: 1;
+        padding: 12px 16px;
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        font-family: "Outfit", sans-serif;
+        font-size: 1rem;
+        color: var(--text);
+        background: var(--sand);
+        transition: border-color 0.2s;
+        resize: none;
+        min-height: 48px;
+      }
+      .goal-input:focus {
+        outline: none;
+        border-color: var(--gold);
+        background: var(--white);
+      }
 
-    /* ===== FASTING TRACKER ===== */
-    .tracker-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
-      gap: 12px;
-      margin-top: 20px;
-    }
+      /* ===== EMAAN STATE ===== */
+      .emaan-textarea {
+        width: 100%;
+        min-height: 200px;
+        padding: 20px;
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        font-family: "Outfit", sans-serif;
+        font-size: 1rem;
+        color: var(--text);
+        background: var(--sand);
+        line-height: 1.8;
+        transition: border-color 0.2s;
+        resize: vertical;
+      }
+      .emaan-textarea:focus {
+        outline: none;
+        border-color: var(--gold);
+        background: var(--white);
+      }
 
-    .tracker-day {
-      aspect-ratio: 1;
-      border-radius: var(--radius);
-      border: 2px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: all 0.2s;
-      background: var(--white);
-      position: relative;
-    }
-    .tracker-day:hover { border-color: var(--gold); transform: scale(1.05); }
-    .tracker-day .day-num {
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: var(--deep-blue);
-    }
-    .tracker-day .day-label {
-      font-size: 0.65rem;
-      color: var(--text-light);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
+      /* ===== FASTING TRACKER ===== */
+      .tracker-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+        gap: 12px;
+        margin-top: 20px;
+      }
 
-    .tracker-day.fasted {
-      background: var(--green-light);
-      border-color: var(--green);
-    }
-    .tracker-day.fasted .day-num { color: var(--green); }
-    .tracker-day.fasted::after {
-      content: '✓';
-      position: absolute;
-      top: 4px; right: 6px;
-      color: var(--green);
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
+      .tracker-day {
+        aspect-ratio: 1;
+        border-radius: var(--radius);
+        border: 2px solid var(--border);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.2s;
+        background: var(--white);
+        position: relative;
+      }
+      .tracker-day:hover {
+        border-color: var(--gold);
+        transform: scale(1.05);
+      }
+      .tracker-day .day-num {
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: var(--deep-blue);
+      }
+      .tracker-day .day-label {
+        font-size: 0.65rem;
+        color: var(--text-light);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
 
-    .tracker-day.missed {
-      background: var(--red-light);
-      border-color: var(--red);
-    }
-    .tracker-day.missed .day-num { color: var(--red); }
-    .tracker-day.missed::after {
-      content: '✗';
-      position: absolute;
-      top: 4px; right: 6px;
-      color: var(--red);
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
+      .tracker-day.fasted {
+        background: var(--green-light);
+        border-color: var(--green);
+      }
+      .tracker-day.fasted .day-num {
+        color: var(--green);
+      }
+      .tracker-day.fasted::after {
+        content: "✓";
+        position: absolute;
+        top: 4px;
+        right: 6px;
+        color: var(--green);
+        font-size: 0.8rem;
+        font-weight: 700;
+      }
 
-    .tracker-legend {
-      display: flex;
-      gap: 20px;
-      margin-top: 16px;
-      font-size: 0.85rem;
-      color: var(--text-light);
-    }
-    .tracker-legend span {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .legend-dot {
-      width: 12px; height: 12px;
-      border-radius: 50%;
-      display: inline-block;
-    }
+      .tracker-day.missed {
+        background: var(--red-light);
+        border-color: var(--red);
+      }
+      .tracker-day.missed .day-num {
+        color: var(--red);
+      }
+      .tracker-day.missed::after {
+        content: "✗";
+        position: absolute;
+        top: 4px;
+        right: 6px;
+        color: var(--red);
+        font-size: 0.8rem;
+        font-weight: 700;
+      }
 
-    /* ===== DAILY PAGES ===== */
-    .daily-card {
-      background: var(--card-bg);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      border: 1px solid var(--border);
-      overflow: hidden;
-    }
+      .tracker-legend {
+        display: flex;
+        gap: 20px;
+        margin-top: 16px;
+        font-size: 0.85rem;
+        color: var(--text-light);
+      }
+      .tracker-legend span {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .legend-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        display: inline-block;
+      }
 
-    .daily-header {
-      background: linear-gradient(135deg, var(--deep-blue), var(--royal-blue));
-      padding: 24px 28px;
-      color: var(--white);
-      position: relative;
-    }
+      /* ===== DAILY PAGES ===== */
+      .daily-card {
+        background: var(--card-bg);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        border: 1px solid var(--border);
+        overflow: hidden;
+      }
 
-    .daily-header h2 {
-      font-family: 'Amiri', serif;
-      font-size: 1.6rem;
-    }
+      .daily-header {
+        background: linear-gradient(
+          135deg,
+          var(--deep-blue),
+          var(--royal-blue)
+        );
+        padding: 24px 28px;
+        color: var(--white);
+        position: relative;
+      }
 
-    .daily-header .date-input {
-      background: rgba(255,255,255,0.15);
-      border: 1px solid rgba(255,255,255,0.3);
-      border-radius: 8px;
-      padding: 6px 12px;
-      color: var(--white);
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.85rem;
-      margin-top: 8px;
-    }
-    .daily-header .date-input::placeholder { color: rgba(255,255,255,0.5); }
+      .daily-header h2 {
+        font-family: "Amiri", serif;
+        font-size: 1.6rem;
+      }
 
-    .daily-question {
-      background: var(--gold-glow);
-      border-left: 4px solid var(--gold);
-      padding: 14px 20px;
-      margin: 20px 24px;
-      border-radius: 0 8px 8px 0;
-      font-family: 'Amiri', serif;
-      font-size: 1.05rem;
-      color: var(--deep-blue);
-      font-style: italic;
-    }
+      .daily-header .date-input {
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 8px;
+        padding: 6px 12px;
+        color: var(--white);
+        font-family: "Outfit", sans-serif;
+        font-size: 0.85rem;
+        margin-top: 8px;
+      }
+      .daily-header .date-input::placeholder {
+        color: rgba(255, 255, 255, 0.5);
+      }
 
-    .daily-body { padding: 0 24px 24px; }
+      .daily-question {
+        background: var(--gold-glow);
+        border-left: 4px solid var(--gold);
+        padding: 14px 20px;
+        margin: 20px 24px;
+        border-radius: 0 8px 8px 0;
+        font-family: "Amiri", serif;
+        font-size: 1.05rem;
+        color: var(--deep-blue);
+        font-style: italic;
+      }
 
-    .category-block {
-      margin-bottom: 24px;
-    }
+      .daily-body {
+        padding: 0 24px 24px;
+      }
 
-    .category-title {
-      font-weight: 600;
-      font-size: 1rem;
-      color: var(--deep-blue);
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+      .category-block {
+        margin-bottom: 24px;
+      }
 
-    .category-title .icon {
-      width: 28px; height: 28px;
-      background: linear-gradient(135deg, var(--gold), var(--gold-light));
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.9rem;
-    }
+      .category-title {
+        font-weight: 600;
+        font-size: 1rem;
+        color: var(--deep-blue);
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
 
-    .check-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+      .category-title .icon {
+        width: 28px;
+        height: 28px;
+        background: linear-gradient(135deg, var(--gold), var(--gold-light));
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+      }
 
-    .check-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 14px;
-      border: 1.5px solid var(--border);
-      border-radius: 100px;
-      cursor: pointer;
-      transition: all 0.2s;
-      font-size: 0.85rem;
-      user-select: none;
-      background: var(--white);
-    }
-    .check-item:hover { border-color: var(--gold); }
-    .check-item.checked {
-      background: var(--green-light);
-      border-color: var(--green);
-      color: var(--green);
-    }
-    .check-item.checked .checkmark { background: var(--green); color: var(--white); }
+      .check-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
 
-    .checkmark {
-      width: 20px; height: 20px;
-      border-radius: 50%;
-      border: 2px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.65rem;
-      transition: all 0.2s;
-      flex-shrink: 0;
-    }
+      .check-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        border: 1.5px solid var(--border);
+        border-radius: 100px;
+        cursor: pointer;
+        transition: all 0.2s;
+        font-size: 0.85rem;
+        user-select: none;
+        background: var(--white);
+      }
+      .check-item:hover {
+        border-color: var(--gold);
+      }
+      .check-item.checked {
+        background: var(--green-light);
+        border-color: var(--green);
+        color: var(--green);
+      }
+      .check-item.checked .checkmark {
+        background: var(--green);
+        color: var(--white);
+      }
 
-    .sub-label {
-      font-size: 0.8rem;
-      color: var(--text-light);
-      margin-top: 10px;
-      margin-bottom: 6px;
-      font-weight: 500;
-    }
+      .checkmark {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        border: 2px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.65rem;
+        transition: all 0.2s;
+        flex-shrink: 0;
+      }
 
-    .mini-input {
-      width: 100%;
-      padding: 10px 14px;
-      border: 1.5px solid var(--border);
-      border-radius: 8px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.9rem;
-      background: var(--sand);
-      color: var(--text);
-      transition: border-color 0.2s;
-    }
-    .mini-input:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: var(--white);
-    }
+      .sub-label {
+        font-size: 0.8rem;
+        color: var(--text-light);
+        margin-top: 10px;
+        margin-bottom: 6px;
+        font-weight: 500;
+      }
 
-    .quran-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
+      .mini-input {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1.5px solid var(--border);
+        border-radius: 8px;
+        font-family: "Outfit", sans-serif;
+        font-size: 0.9rem;
+        background: var(--sand);
+        color: var(--text);
+        transition: border-color 0.2s;
+      }
+      .mini-input:focus {
+        outline: none;
+        border-color: var(--gold);
+        background: var(--white);
+      }
 
-    .quran-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.85rem;
-      color: var(--text-light);
-    }
-    .quran-row input {
-      flex: 1;
-      padding: 8px 10px;
-      border: 1.5px solid var(--border);
-      border-radius: 6px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.85rem;
-      background: var(--sand);
-      color: var(--text);
-    }
-    .quran-row input:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: var(--white);
-    }
+      .quran-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
 
-    /* Quote of the Day */
-    .quote-box {
-      background: linear-gradient(135deg, var(--navy), var(--deep-blue));
-      border-radius: var(--radius);
-      padding: 24px;
-      margin-top: 20px;
-      color: var(--white);
-      position: relative;
-      overflow: hidden;
-    }
-    .quote-box::before {
-      content: '"';
-      position: absolute;
-      top: -10px; left: 10px;
-      font-family: 'Amiri', serif;
-      font-size: 6rem;
-      color: var(--gold);
-      opacity: 0.2;
-      line-height: 1;
-    }
-    .quote-text {
-      font-family: 'Amiri', serif;
-      font-size: 0.95rem;
-      line-height: 1.7;
-      position: relative;
-      z-index: 1;
-    }
-    .quote-source {
-      margin-top: 10px;
-      font-size: 0.8rem;
-      color: var(--gold-light);
-      font-style: italic;
-    }
+      .quran-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.85rem;
+        color: var(--text-light);
+      }
+      .quran-row input {
+        flex: 1;
+        padding: 8px 10px;
+        border: 1.5px solid var(--border);
+        border-radius: 6px;
+        font-family: "Outfit", sans-serif;
+        font-size: 0.85rem;
+        background: var(--sand);
+        color: var(--text);
+      }
+      .quran-row input:focus {
+        outline: none;
+        border-color: var(--gold);
+        background: var(--white);
+      }
 
-    /* Notes & Reflections */
-    .reflections-textarea {
-      width: 100%;
-      min-height: 120px;
-      padding: 16px;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.9rem;
-      color: var(--text);
-      background: var(--sand);
-      line-height: 1.7;
-      resize: vertical;
-      transition: border-color 0.2s;
-    }
-    .reflections-textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: var(--white);
-    }
+      /* Quote of the Day */
+      .quote-box {
+        background: linear-gradient(135deg, var(--navy), var(--deep-blue));
+        border-radius: var(--radius);
+        padding: 24px;
+        margin-top: 20px;
+        color: var(--white);
+        position: relative;
+        overflow: hidden;
+      }
+      .quote-box::before {
+        content: '"';
+        position: absolute;
+        top: -10px;
+        left: 10px;
+        font-family: "Amiri", serif;
+        font-size: 6rem;
+        color: var(--gold);
+        opacity: 0.2;
+        line-height: 1;
+      }
+      .quote-text {
+        font-family: "Amiri", serif;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        position: relative;
+        z-index: 1;
+      }
+      .quote-source {
+        margin-top: 10px;
+        font-size: 0.8rem;
+        color: var(--gold-light);
+        font-style: italic;
+      }
 
-    /* ===== DAY NAVIGATION ===== */
-    .day-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 24px;
-    }
-    .day-nav-btn {
-      padding: 10px 24px;
-      border: 2px solid var(--deep-blue);
-      border-radius: 100px;
-      background: var(--white);
-      color: var(--deep-blue);
-      font-family: 'Outfit', sans-serif;
-      font-weight: 600;
-      font-size: 0.9rem;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .day-nav-btn:hover {
-      background: var(--deep-blue);
-      color: var(--white);
-    }
-    .day-nav-btn:disabled {
-      opacity: 0.3;
-      cursor: not-allowed;
-    }
+      /* Notes & Reflections */
+      .reflections-textarea {
+        width: 100%;
+        min-height: 120px;
+        padding: 16px;
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        font-family: "Outfit", sans-serif;
+        font-size: 0.9rem;
+        color: var(--text);
+        background: var(--sand);
+        line-height: 1.7;
+        resize: vertical;
+        transition: border-color 0.2s;
+      }
+      .reflections-textarea:focus {
+        outline: none;
+        border-color: var(--gold);
+        background: var(--white);
+      }
 
-    /* ===== SAVE INDICATOR ===== */
-    .save-indicator {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: var(--green);
-      color: var(--white);
-      padding: 10px 20px;
-      border-radius: 100px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      box-shadow: var(--shadow-lg);
-      transform: translateY(80px);
-      transition: transform 0.3s ease;
-      z-index: 1000;
-    }
-    .save-indicator.show { transform: translateY(0); }
+      /* ===== DAY NAVIGATION ===== */
+      .day-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 24px;
+      }
+      .day-nav-btn {
+        padding: 10px 24px;
+        border: 2px solid var(--deep-blue);
+        border-radius: 100px;
+        background: var(--white);
+        color: var(--deep-blue);
+        font-family: "Outfit", sans-serif;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .day-nav-btn:hover {
+        background: var(--deep-blue);
+        color: var(--white);
+      }
+      .day-nav-btn:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+      }
 
-    /* ===== PROGRESS BAR ===== */
-    .progress-section {
-      margin-bottom: 24px;
-    }
-    .progress-bar-outer {
-      height: 8px;
-      background: var(--border);
-      border-radius: 100px;
-      overflow: hidden;
-      margin-top: 8px;
-    }
-    .progress-bar-inner {
-      height: 100%;
-      background: linear-gradient(90deg, var(--gold), var(--gold-light));
-      border-radius: 100px;
-      transition: width 0.5s ease;
-    }
-    .progress-label {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.8rem;
-      color: var(--text-light);
-    }
+      /* ===== SAVE INDICATOR ===== */
+      .save-indicator {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: var(--green);
+        color: var(--white);
+        padding: 10px 20px;
+        border-radius: 100px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        box-shadow: var(--shadow-lg);
+        transform: translateY(80px);
+        transition: transform 0.3s ease;
+        z-index: 1000;
+      }
+      .save-indicator.show {
+        transform: translateY(0);
+      }
 
-    /* ===== RESPONSIVE ===== */
-    @media (max-width: 600px) {
-      .hero { padding: 40px 16px 60px; }
-      .goals-card, .daily-body { padding: 20px 16px; }
-      .daily-header { padding: 20px 16px; }
-      .daily-question { margin: 16px; }
-      .tracker-grid { grid-template-columns: repeat(5, 1fr); gap: 8px; }
-      .quran-grid { grid-template-columns: 1fr; }
-      .check-group { gap: 6px; }
-      .nav-inner { padding: 0; }
-    }
+      /* ===== PROGRESS BAR ===== */
+      .progress-section {
+        margin-bottom: 24px;
+      }
+      .progress-bar-outer {
+        height: 8px;
+        background: var(--border);
+        border-radius: 100px;
+        overflow: hidden;
+        margin-top: 8px;
+      }
+      .progress-bar-inner {
+        height: 100%;
+        background: linear-gradient(90deg, var(--gold), var(--gold-light));
+        border-radius: 100px;
+        transition: width 0.5s ease;
+      }
+      .progress-label {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.8rem;
+        color: var(--text-light);
+      }
 
-    /* Print styles */
-    @media print {
-      .nav, .day-nav, .save-indicator { display: none; }
-      .section { display: block !important; page-break-after: always; }
-      .hero { padding: 30px 20px 40px; }
-    }
-  </style>
-</head>
-<body>
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 600px) {
+        .hero {
+          padding: 40px 16px 60px;
+        }
+        .goals-card,
+        .daily-body {
+          padding: 20px 16px;
+        }
+        .daily-header {
+          padding: 20px 16px;
+        }
+        .daily-question {
+          margin: 16px;
+        }
+        .tracker-grid {
+          grid-template-columns: repeat(5, 1fr);
+          gap: 8px;
+        }
+        .quran-grid {
+          grid-template-columns: 1fr;
+        }
+        .check-group {
+          gap: 6px;
+        }
+        .nav-inner {
+          padding: 0;
+        }
+      }
 
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-content">
-      <div class="crescent"></div>
-      <h1>My Ramadan Planner</h1>
-      <p>30 Days of Special Worship</p>
-      <div class="subtitle">Ramadan 2026 · 1447 AH</div>
+      /* Print styles */
+      @media print {
+        .nav,
+        .day-nav,
+        .save-indicator {
+          display: none;
+        }
+        .section {
+          display: block !important;
+          page-break-after: always;
+        }
+        .hero {
+          padding: 30px 20px 40px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-content">
+        <div class="crescent"></div>
+        <h1>My Ramadan Planner</h1>
+        <p>30 Days of Special Worship</p>
+        <div class="subtitle">Ramadan 2026 · 1447 AH</div>
+      </div>
+      <div class="mosque-silhouette"></div>
     </div>
-    <div class="mosque-silhouette"></div>
-  </div>
 
-  <!-- NAVIGATION -->
-  <nav class="nav">
-    <div class="nav-inner" id="nav"></div>
-  </nav>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav-inner" id="nav"></div>
+    </nav>
 
-  <!-- MAIN CONTENT -->
-  <main class="container" id="app"></main>
+    <!-- MAIN CONTENT -->
+    <main class="container" id="app"></main>
 
-  <!-- SAVE INDICATOR -->
-  <div class="save-indicator" id="saveIndicator">✓ Saved</div>
+    <!-- SAVE INDICATOR -->
+    <div class="save-indicator" id="saveIndicator">✓ Saved</div>
 
-  <script>
-    // ===== DATA =====
-    const QUOTES = [
-      { text: "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion.", source: "Surah Al-Baqarah, 2:185" },
-      { text: "Whoever observes fasts during the month of Ramadan out of sincere faith, and hoping to attain Allah's rewards, then all his past sins will be forgiven.", source: "Sahih al-Bukhari 38" },
-      { text: "When Ramadan begins, the gates of Jannah are opened, the gates of Hell are closed, and the devils are chained.", source: "Al-Bukhari and Muslim — Riyad as-Salihin 1220" },
-      { text: "Take Suhur (pre-dawn meal) as there is a blessing in it.", source: "Sahih al-Bukhari 1923" },
-      { text: "Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.", source: "Surah Al-Baqarah, 2:185" },
-      { text: "He who observes optional prayer (Tarawih prayers) throughout Ramadan, out of sincerity of Faith and in the hope of earning reward will have his past sins pardoned.", source: "Al-Bukhari and Muslim — Riyad as-Salihin 1187" },
-      { text: "And when My servants ask you concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.", source: "Surah Al-Baqarah, 2:186" },
-      { text: "The Messenger of Allah (ﷺ) used to strive more in worship during Ramadan than he strove in any other time of the year.", source: "Muslim — Riyad as-Salihin 1194" },
-      { text: "And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah.", source: "Surah Al-Baqarah, 2:110" },
-      { text: "The Prophet (ﷺ) was the most generous of all the people, and he used to become more generous in Ramadan.", source: "Sahih al-Bukhari 3554" },
-      { text: "And establish prayer and give zakah and obey the Messenger - that you may receive mercy.", source: "Surah An-Noor, 24:56" },
-      { text: "For every good deed that the son of Adam does, he will have (the reward of) ten the like thereof, except for fasting. It is for Me and I shall reward for it.", source: "Sunan an-Nasa'i 2219" },
-      { text: "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous.", source: "Surah Al-Baqarah, 2:183" },
-      { text: "I never saw the Prophet (ﷺ) singling out any day's fast and considering it more excellent than another, except the day of 'Ashura and this month, meaning the month of Ramadan.", source: "Mishkat al-Masabih 2040" },
-      { text: "And We have certainly made the Qur'an easy for remembrance, so is there any who will remember?", source: "Surah Al-Qamar, 54:17" },
-      { text: "In Paradise there is a gate which is called Rayyan through which only the people who fast would enter on the Day of Resurrection.", source: "Sahih Muslim 1152" },
-      { text: "There are two joys for the fasting person: the joy when he breaks his fast, and the joy of when he meets his Lord.", source: "Jami` at-Tirmidhi 766" },
-      { text: "Say: Allahumma innaka 'afuwwun tuhibbul-'afwa, fa'fu 'anni — O Allah, You are Forgiving and love forgiveness, so forgive me.", source: "Sunan Ibn Majah 3850" },
-      { text: "When the last ten nights (of Ramadan) would begin, the Messenger of Allah (ﷺ) would keep awake at night (for prayer and devotion), awaken his family and prepare himself to be more diligent in worship.", source: "Riyad as-Salihin 1193" },
-      { text: "Look for the Night of Qadr in the last ten nights of the month of Ramadan.", source: "Sahih al-Bukhari 2020" },
-      { text: "Whosoever performs Qiyam during Lailat-ul-Qadr (Night of Decree), with Faith and being hopeful of Allah's reward, will have his former sins forgiven.", source: "Al-Bukhari and Muslim — Riyad as-Salihin 1189" },
-      { text: "Indeed, We sent it down during a blessed night. Indeed, We were to warn [mankind]. On that night is made distinct every precise matter.", source: "Surah Ad-Dukhaan, 44:3-4" },
-      { text: "The Messenger of Allah (ﷺ) was shown the lifespans of the people before him... so Allah gave him Laylat al-Qadr, which is better than a thousand months.", source: "Muwatta Malik, Book 19, Hadith 16" },
-      { text: "There are three whose supplication is not rejected: The fasting person when he breaks his fast, the just leader, and the supplication of the oppressed person.", source: "Jami` at-Tirmidhi 3598" },
-      { text: "Fasting and the Qur'an intercede for a servant. Fasting says, 'O my Lord, I have kept him away from his food and his passions by day, so accept my intercession for him.'", source: "Mishkat al-Masabih 1963" },
-      { text: "Whoever gives food for a fasting person to break his fast, he will have a reward like theirs, without that detracting from their reward in the slightest.", source: "Sunan Ibn Majah, Book 7, Hadith 109" },
-      { text: "Indeed, We sent the Qur'an down during the Night of Decree... The Night of Decree is better than a thousand months.", source: "Surah Al-Qadr, 97:1-3" },
-      { text: "And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah.", source: "Surah Al-Baqarah, 2:110" },
-      { text: "The most excellent fast after Ramadan is Allah's month al-Muharram, and the most excellent prayer after the prescribed prayer is the prayer during night.", source: "Sunan Abi Dawud 2429" },
-      { text: "He who observes the fasts in the month of Ramadan, and also observes the fasts for six days in the month of Shawwal, it is as if he has observed fasts for the whole year.", source: "Muslim — Riyad as-Salihin 1254" }
-    ];
-
-    const PRAYERS_OBLIGATORY = ['Fajr', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
-    const PRAYERS_VOLUNTARY = ['Tahajjud', 'Duha', 'Taraweeh', 'Witr'];
-    const GOOD_DEEDS = ['Remembrance of Allah', 'Salawat upon the Prophet ﷺ', 'Sadaqah', 'Zakat', 'Service to family', 'Service to community'];
-    const FASTING_CHECKS = ['Had Suhoor', 'Fasted', 'Dua before breaking fast', 'Broke fast on time'];
-
-    // ===== STATE =====
-    const STORAGE_KEY = 'ramadan_planner_2026';
-
-    function loadData() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        return raw ? JSON.parse(raw) : getDefaultData();
-      } catch {
-        return getDefaultData();
-      }
-    }
-
-    function getDefaultData() {
-      const data = {
-        goals: ['', '', ''],
-        emaanBefore: '',
-        emaanAfter: '',
-        fastingTracker: Array(30).fill('none'), // 'none', 'fasted', 'missed'
-        days: []
-      };
-      for (let i = 0; i < 30; i++) {
-        data.days.push({
-          date: '',
-          closerToAllah: '',
-          fasting: {},
-          prayersObl: {},
-          prayersVol: {},
-          otherPrayers: '',
-          quranArabic: '', quranTranslation: '', quranMemorized: '', quranStudied: '', quranNotes: '',
-          goodDeeds: {},
-          goodDeedsNotes: '',
-          reflections: ''
-        });
-      }
-      return data;
-    }
-
-    let data = loadData();
-    let saveTimeout;
-
-    function saveData() {
-      clearTimeout(saveTimeout);
-      saveTimeout = setTimeout(() => {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-        showSaveIndicator();
-      }, 500);
-    }
-
-    function showSaveIndicator() {
-      const el = document.getElementById('saveIndicator');
-      el.classList.add('show');
-      setTimeout(() => el.classList.remove('show'), 1500);
-    }
-
-    // ===== CURRENT PAGE =====
-    let currentPage = 'goals';
-
-    function setPage(page) {
-      currentPage = page;
-      renderNav();
-      renderContent();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    // ===== RENDER NAV =====
-    function renderNav() {
-      const nav = document.getElementById('nav');
-      const pages = [
-        { id: 'goals', label: 'Goals' },
-        { id: 'emaan-before', label: 'Emaan (Before)' },
-        { id: 'tracker', label: 'Fasting Tracker' },
+    <script>
+      // ===== DATA =====
+      const QUOTES = [
+        {
+          text: "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion.",
+          source: "Surah Al-Baqarah, 2:185",
+        },
+        {
+          text: "Whoever observes fasts during the month of Ramadan out of sincere faith, and hoping to attain Allah's rewards, then all his past sins will be forgiven.",
+          source: "Sahih al-Bukhari 38",
+        },
+        {
+          text: "When Ramadan begins, the gates of Jannah are opened, the gates of Hell are closed, and the devils are chained.",
+          source: "Al-Bukhari and Muslim — Riyad as-Salihin 1220",
+        },
+        {
+          text: "Take Suhur (pre-dawn meal) as there is a blessing in it.",
+          source: "Sahih al-Bukhari 1923",
+        },
+        {
+          text: "Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.",
+          source: "Surah Al-Baqarah, 2:185",
+        },
+        {
+          text: "He who observes optional prayer (Tarawih prayers) throughout Ramadan, out of sincerity of Faith and in the hope of earning reward will have his past sins pardoned.",
+          source: "Al-Bukhari and Muslim — Riyad as-Salihin 1187",
+        },
+        {
+          text: "And when My servants ask you concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.",
+          source: "Surah Al-Baqarah, 2:186",
+        },
+        {
+          text: "The Messenger of Allah (ﷺ) used to strive more in worship during Ramadan than he strove in any other time of the year.",
+          source: "Muslim — Riyad as-Salihin 1194",
+        },
+        {
+          text: "And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah.",
+          source: "Surah Al-Baqarah, 2:110",
+        },
+        {
+          text: "The Prophet (ﷺ) was the most generous of all the people, and he used to become more generous in Ramadan.",
+          source: "Sahih al-Bukhari 3554",
+        },
+        {
+          text: "And establish prayer and give zakah and obey the Messenger - that you may receive mercy.",
+          source: "Surah An-Noor, 24:56",
+        },
+        {
+          text: "For every good deed that the son of Adam does, he will have (the reward of) ten the like thereof, except for fasting. It is for Me and I shall reward for it.",
+          source: "Sunan an-Nasa'i 2219",
+        },
+        {
+          text: "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous.",
+          source: "Surah Al-Baqarah, 2:183",
+        },
+        {
+          text: "I never saw the Prophet (ﷺ) singling out any day's fast and considering it more excellent than another, except the day of 'Ashura and this month, meaning the month of Ramadan.",
+          source: "Mishkat al-Masabih 2040",
+        },
+        {
+          text: "And We have certainly made the Qur'an easy for remembrance, so is there any who will remember?",
+          source: "Surah Al-Qamar, 54:17",
+        },
+        {
+          text: "In Paradise there is a gate which is called Rayyan through which only the people who fast would enter on the Day of Resurrection.",
+          source: "Sahih Muslim 1152",
+        },
+        {
+          text: "There are two joys for the fasting person: the joy when he breaks his fast, and the joy of when he meets his Lord.",
+          source: "Jami` at-Tirmidhi 766",
+        },
+        {
+          text: "Say: Allahumma innaka 'afuwwun tuhibbul-'afwa, fa'fu 'anni — O Allah, You are Forgiving and love forgiveness, so forgive me.",
+          source: "Sunan Ibn Majah 3850",
+        },
+        {
+          text: "When the last ten nights (of Ramadan) would begin, the Messenger of Allah (ﷺ) would keep awake at night (for prayer and devotion), awaken his family and prepare himself to be more diligent in worship.",
+          source: "Riyad as-Salihin 1193",
+        },
+        {
+          text: "Look for the Night of Qadr in the last ten nights of the month of Ramadan.",
+          source: "Sahih al-Bukhari 2020",
+        },
+        {
+          text: "Whosoever performs Qiyam during Lailat-ul-Qadr (Night of Decree), with Faith and being hopeful of Allah's reward, will have his former sins forgiven.",
+          source: "Al-Bukhari and Muslim — Riyad as-Salihin 1189",
+        },
+        {
+          text: "Indeed, We sent it down during a blessed night. Indeed, We were to warn [mankind]. On that night is made distinct every precise matter.",
+          source: "Surah Ad-Dukhaan, 44:3-4",
+        },
+        {
+          text: "The Messenger of Allah (ﷺ) was shown the lifespans of the people before him... so Allah gave him Laylat al-Qadr, which is better than a thousand months.",
+          source: "Muwatta Malik, Book 19, Hadith 16",
+        },
+        {
+          text: "There are three whose supplication is not rejected: The fasting person when he breaks his fast, the just leader, and the supplication of the oppressed person.",
+          source: "Jami` at-Tirmidhi 3598",
+        },
+        {
+          text: "Fasting and the Qur'an intercede for a servant. Fasting says, 'O my Lord, I have kept him away from his food and his passions by day, so accept my intercession for him.'",
+          source: "Mishkat al-Masabih 1963",
+        },
+        {
+          text: "Whoever gives food for a fasting person to break his fast, he will have a reward like theirs, without that detracting from their reward in the slightest.",
+          source: "Sunan Ibn Majah, Book 7, Hadith 109",
+        },
+        {
+          text: "Indeed, We sent the Qur'an down during the Night of Decree... The Night of Decree is better than a thousand months.",
+          source: "Surah Al-Qadr, 97:1-3",
+        },
+        {
+          text: "And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah.",
+          source: "Surah Al-Baqarah, 2:110",
+        },
+        {
+          text: "The most excellent fast after Ramadan is Allah's month al-Muharram, and the most excellent prayer after the prescribed prayer is the prayer during night.",
+          source: "Sunan Abi Dawud 2429",
+        },
+        {
+          text: "He who observes the fasts in the month of Ramadan, and also observes the fasts for six days in the month of Shawwal, it is as if he has observed fasts for the whole year.",
+          source: "Muslim — Riyad as-Salihin 1254",
+        },
       ];
-      for (let i = 1; i <= 30; i++) {
-        pages.push({ id: `day-${i}`, label: `Day ${i}` });
-      }
-      pages.push({ id: 'emaan-after', label: 'Emaan (After)' });
 
-      nav.innerHTML = pages.map(p =>
-        `<button class="nav-btn ${currentPage === p.id ? 'active' : ''}" onclick="setPage('${p.id}')">${p.label}</button>`
-      ).join('');
+      const PRAYERS_OBLIGATORY = ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"];
+      const PRAYERS_VOLUNTARY = ["Tahajjud", "Duha", "Taraweeh", "Witr"];
+      const GOOD_DEEDS = [
+        "Remembrance of Allah",
+        "Salawat upon the Prophet ﷺ",
+        "Sadaqah",
+        "Zakat",
+        "Service to family",
+        "Service to community",
+      ];
+      const FASTING_CHECKS = [
+        "Had Suhoor",
+        "Fasted",
+        "Dua before breaking fast",
+        "Broke fast on time",
+      ];
 
-      // Scroll active into view
-      setTimeout(() => {
-        const active = nav.querySelector('.active');
-        if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-      }, 50);
-    }
+      // ===== STATE =====
+      const STORAGE_KEY = "ramadan_planner_2026";
 
-    // ===== RENDER CONTENT =====
-    function renderContent() {
-      const app = document.getElementById('app');
-
-      if (currentPage === 'goals') {
-        app.innerHTML = renderGoals();
-      } else if (currentPage === 'emaan-before') {
-        app.innerHTML = renderEmaan('before');
-      } else if (currentPage === 'emaan-after') {
-        app.innerHTML = renderEmaan('after');
-      } else if (currentPage === 'tracker') {
-        app.innerHTML = renderTracker();
-      } else if (currentPage.startsWith('day-')) {
-        const dayNum = parseInt(currentPage.split('-')[1]);
-        app.innerHTML = renderDay(dayNum);
+      function loadData() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          return raw ? JSON.parse(raw) : getDefaultData();
+        } catch {
+          return getDefaultData();
+        }
       }
 
-      // Bind events
-      bindEvents();
-    }
+      function getDefaultData() {
+        const data = {
+          goals: ["", "", ""],
+          emaanBefore: "",
+          emaanAfter: "",
+          fastingTracker: Array(30).fill("none"), // 'none', 'fasted', 'missed'
+          days: [],
+        };
+        for (let i = 0; i < 30; i++) {
+          data.days.push({
+            date: "",
+            closerToAllah: "",
+            fasting: {},
+            prayersObl: {},
+            prayersVol: {},
+            otherPrayers: "",
+            quranArabic: "",
+            quranTranslation: "",
+            quranMemorized: "",
+            quranStudied: "",
+            quranNotes: "",
+            goodDeeds: {},
+            goodDeedsNotes: "",
+            reflections: "",
+          });
+        }
+        return data;
+      }
 
-    function renderGoals() {
-      return `
+      let data = loadData();
+      let saveTimeout;
+
+      function saveData() {
+        clearTimeout(saveTimeout);
+        saveTimeout = setTimeout(() => {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+          showSaveIndicator();
+        }, 500);
+      }
+
+      function showSaveIndicator() {
+        const el = document.getElementById("saveIndicator");
+        el.classList.add("show");
+        setTimeout(() => el.classList.remove("show"), 1500);
+      }
+
+      // ===== CURRENT PAGE =====
+      let currentPage = "goals";
+
+      function setPage(page) {
+        currentPage = page;
+        renderNav();
+        renderContent();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // ===== RENDER NAV =====
+      function renderNav() {
+        const nav = document.getElementById("nav");
+        const pages = [
+          { id: "goals", label: "Goals" },
+          { id: "emaan-before", label: "Emaan (Before)" },
+          { id: "tracker", label: "Fasting Tracker" },
+        ];
+        for (let i = 1; i <= 30; i++) {
+          pages.push({ id: `day-${i}`, label: `Day ${i}` });
+        }
+        pages.push({ id: "emaan-after", label: "Emaan (After)" });
+
+        nav.innerHTML = pages
+          .map(
+            (p) =>
+              `<button class="nav-btn ${currentPage === p.id ? "active" : ""}" onclick="setPage('${p.id}')">${p.label}</button>`,
+          )
+          .join("");
+
+        // Scroll active into view
+        setTimeout(() => {
+          const active = nav.querySelector(".active");
+          if (active)
+            active.scrollIntoView({
+              behavior: "smooth",
+              inline: "center",
+              block: "nearest",
+            });
+        }, 50);
+      }
+
+      // ===== RENDER CONTENT =====
+      function renderContent() {
+        const app = document.getElementById("app");
+
+        if (currentPage === "goals") {
+          app.innerHTML = renderGoals();
+        } else if (currentPage === "emaan-before") {
+          app.innerHTML = renderEmaan("before");
+        } else if (currentPage === "emaan-after") {
+          app.innerHTML = renderEmaan("after");
+        } else if (currentPage === "tracker") {
+          app.innerHTML = renderTracker();
+        } else if (currentPage.startsWith("day-")) {
+          const dayNum = parseInt(currentPage.split("-")[1]);
+          app.innerHTML = renderDay(dayNum);
+        }
+
+        // Bind events
+        bindEvents();
+      }
+
+      function renderGoals() {
+        return `
         <div class="goals-card section active">
           <h2 class="section-title">My Goals</h2>
           <p class="section-subtitle">For the best Ramadan ever!</p>
-          ${data.goals.map((g, i) => `
+          ${data.goals
+            .map(
+              (g, i) => `
             <div class="goal-item">
               <div class="goal-number">${i + 1}</div>
               <textarea class="goal-input" data-field="goal" data-index="${i}" placeholder="Enter your goal...">${g}</textarea>
             </div>
-          `).join('')}
+          `,
+            )
+            .join("")}
         </div>
       `;
-    }
+      }
 
-    function renderEmaan(when) {
-      const val = when === 'before' ? data.emaanBefore : data.emaanAfter;
-      return `
+      function renderEmaan(when) {
+        const val = when === "before" ? data.emaanBefore : data.emaanAfter;
+        return `
         <div class="goals-card section active">
           <h2 class="section-title">My State of Emaan</h2>
-          <p class="section-subtitle">${when === 'before' ? 'Before' : 'After'} Ramadan — Reflect on your spiritual state</p>
+          <p class="section-subtitle">${when === "before" ? "Before" : "After"} Ramadan — Reflect on your spiritual state</p>
           <textarea class="emaan-textarea" data-field="emaan-${when}" placeholder="Write about your current spiritual state, how you feel about your connection with Allah SWT, your ibadah habits, and what you hope to improve...">${val}</textarea>
         </div>
       `;
-    }
+      }
 
-    function renderTracker() {
-      const fastedCount = data.fastingTracker.filter(s => s === 'fasted').length;
-      const pct = Math.round((fastedCount / 30) * 100);
-      return `
+      function renderTracker() {
+        const fastedCount = data.fastingTracker.filter(
+          (s) => s === "fasted",
+        ).length;
+        const pct = Math.round((fastedCount / 30) * 100);
+        return `
         <div class="goals-card section active">
           <h2 class="section-title">Fasting Tracker</h2>
           <p class="section-subtitle">Tap once to mark fasted, tap again for missed, tap again to reset</p>
@@ -885,12 +1161,16 @@
             </div>
           </div>
           <div class="tracker-grid">
-            ${data.fastingTracker.map((state, i) => `
+            ${data.fastingTracker
+              .map(
+                (state, i) => `
               <div class="tracker-day ${state}" data-tracker="${i}" onclick="cycleTracker(${i})">
                 <span class="day-num">${i + 1}</span>
                 <span class="day-label">Ramadan</span>
               </div>
-            `).join('')}
+            `,
+              )
+              .join("")}
           </div>
           <div class="tracker-legend">
             <span><span class="legend-dot" style="background: var(--border)"></span> Not tracked</span>
@@ -899,14 +1179,14 @@
           </div>
         </div>
       `;
-    }
+      }
 
-    function renderDay(num) {
-      const idx = num - 1;
-      const d = data.days[idx];
-      const q = QUOTES[idx];
+      function renderDay(num) {
+        const idx = num - 1;
+        const d = data.days[idx];
+        const q = QUOTES[idx];
 
-      return `
+        return `
         <div class="daily-card section active">
           <div class="daily-header">
             <h2>${num} Ramadan</h2>
@@ -925,12 +1205,14 @@
             <div class="category-block">
               <div class="category-title"><span class="icon">🌙</span> Fasting</div>
               <div class="check-group">
-                ${FASTING_CHECKS.map(f => `
-                  <div class="check-item ${d.fasting[f] ? 'checked' : ''}" data-check="fasting" data-key="${f}" data-day="${idx}">
-                    <span class="checkmark">${d.fasting[f] ? '✓' : ''}</span>
+                ${FASTING_CHECKS.map(
+                  (f) => `
+                  <div class="check-item ${d.fasting[f] ? "checked" : ""}" data-check="fasting" data-key="${f}" data-day="${idx}">
+                    <span class="checkmark">${d.fasting[f] ? "✓" : ""}</span>
                     ${f}
                   </div>
-                `).join('')}
+                `,
+                ).join("")}
               </div>
             </div>
 
@@ -939,21 +1221,25 @@
               <div class="category-title"><span class="icon">🕌</span> Prayer</div>
               <div class="sub-label">Obligatory</div>
               <div class="check-group">
-                ${PRAYERS_OBLIGATORY.map(p => `
-                  <div class="check-item ${d.prayersObl[p] ? 'checked' : ''}" data-check="prayersObl" data-key="${p}" data-day="${idx}">
-                    <span class="checkmark">${d.prayersObl[p] ? '✓' : ''}</span>
+                ${PRAYERS_OBLIGATORY.map(
+                  (p) => `
+                  <div class="check-item ${d.prayersObl[p] ? "checked" : ""}" data-check="prayersObl" data-key="${p}" data-day="${idx}">
+                    <span class="checkmark">${d.prayersObl[p] ? "✓" : ""}</span>
                     ${p}
                   </div>
-                `).join('')}
+                `,
+                ).join("")}
               </div>
               <div class="sub-label">Voluntary</div>
               <div class="check-group">
-                ${PRAYERS_VOLUNTARY.map(p => `
-                  <div class="check-item ${d.prayersVol[p] ? 'checked' : ''}" data-check="prayersVol" data-key="${p}" data-day="${idx}">
-                    <span class="checkmark">${d.prayersVol[p] ? '✓' : ''}</span>
+                ${PRAYERS_VOLUNTARY.map(
+                  (p) => `
+                  <div class="check-item ${d.prayersVol[p] ? "checked" : ""}" data-check="prayersVol" data-key="${p}" data-day="${idx}">
+                    <span class="checkmark">${d.prayersVol[p] ? "✓" : ""}</span>
                     ${p}
                   </div>
-                `).join('')}
+                `,
+                ).join("")}
               </div>
               <div class="sub-label">Other prayers</div>
               <input class="mini-input" data-field="otherPrayers" data-day="${idx}" value="${d.otherPrayers}" placeholder="e.g. Salat al-Istikhara, Salat al-Tawbah...">
@@ -976,12 +1262,14 @@
             <div class="category-block">
               <div class="category-title"><span class="icon">💛</span> Good Deeds</div>
               <div class="check-group">
-                ${GOOD_DEEDS.map(g => `
-                  <div class="check-item ${d.goodDeeds[g] ? 'checked' : ''}" data-check="goodDeeds" data-key="${g}" data-day="${idx}">
-                    <span class="checkmark">${d.goodDeeds[g] ? '✓' : ''}</span>
+                ${GOOD_DEEDS.map(
+                  (g) => `
+                  <div class="check-item ${d.goodDeeds[g] ? "checked" : ""}" data-check="goodDeeds" data-key="${g}" data-day="${idx}">
+                    <span class="checkmark">${d.goodDeeds[g] ? "✓" : ""}</span>
                     ${g}
                   </div>
-                `).join('')}
+                `,
+                ).join("")}
               </div>
               <div class="sub-label">Notes</div>
               <input class="mini-input" data-field="goodDeedsNotes" data-day="${idx}" value="${d.goodDeedsNotes}" placeholder="Details about your good deeds today...">
@@ -1003,60 +1291,67 @@
 
         <!-- Day Navigation -->
         <div class="day-nav">
-          <button class="day-nav-btn" onclick="setPage('day-${num - 1}')" ${num === 1 ? 'disabled' : ''}>← Day ${num - 1}</button>
-          <button class="day-nav-btn" onclick="setPage('day-${num + 1}')" ${num === 30 ? 'disabled' : ''}>Day ${num + 1} →</button>
+          <button class="day-nav-btn" onclick="setPage('day-${num - 1}')" ${num === 1 ? "disabled" : ""}>← Day ${num - 1}</button>
+          <button class="day-nav-btn" onclick="setPage('day-${num + 1}')" ${num === 30 ? "disabled" : ""}>Day ${num + 1} →</button>
         </div>
       `;
-    }
+      }
 
-    // ===== EVENT BINDING =====
-    function bindEvents() {
-      // Text inputs and textareas
-      document.querySelectorAll('[data-field]').forEach(el => {
-        const evt = el.tagName === 'TEXTAREA' || el.tagName === 'INPUT' ? 'input' : 'change';
-        el.addEventListener(evt, (e) => {
-          const field = el.dataset.field;
-          const dayIdx = el.dataset.day !== undefined ? parseInt(el.dataset.day) : null;
-          const goalIdx = el.dataset.index !== undefined ? parseInt(el.dataset.index) : null;
+      // ===== EVENT BINDING =====
+      function bindEvents() {
+        // Text inputs and textareas
+        document.querySelectorAll("[data-field]").forEach((el) => {
+          const evt =
+            el.tagName === "TEXTAREA" || el.tagName === "INPUT"
+              ? "input"
+              : "change";
+          el.addEventListener(evt, (e) => {
+            const field = el.dataset.field;
+            const dayIdx =
+              el.dataset.day !== undefined ? parseInt(el.dataset.day) : null;
+            const goalIdx =
+              el.dataset.index !== undefined
+                ? parseInt(el.dataset.index)
+                : null;
 
-          if (field === 'goal' && goalIdx !== null) {
-            data.goals[goalIdx] = e.target.value;
-          } else if (field === 'emaan-before') {
-            data.emaanBefore = e.target.value;
-          } else if (field === 'emaan-after') {
-            data.emaanAfter = e.target.value;
-          } else if (dayIdx !== null) {
-            data.days[dayIdx][field] = e.target.value;
-          }
-          saveData();
+            if (field === "goal" && goalIdx !== null) {
+              data.goals[goalIdx] = e.target.value;
+            } else if (field === "emaan-before") {
+              data.emaanBefore = e.target.value;
+            } else if (field === "emaan-after") {
+              data.emaanAfter = e.target.value;
+            } else if (dayIdx !== null) {
+              data.days[dayIdx][field] = e.target.value;
+            }
+            saveData();
+          });
         });
-      });
 
-      // Checkable items
-      document.querySelectorAll('[data-check]').forEach(el => {
-        el.addEventListener('click', () => {
-          const group = el.dataset.check;
-          const key = el.dataset.key;
-          const dayIdx = parseInt(el.dataset.day);
-          data.days[dayIdx][group][key] = !data.days[dayIdx][group][key];
-          saveData();
-          renderContent();
+        // Checkable items
+        document.querySelectorAll("[data-check]").forEach((el) => {
+          el.addEventListener("click", () => {
+            const group = el.dataset.check;
+            const key = el.dataset.key;
+            const dayIdx = parseInt(el.dataset.day);
+            data.days[dayIdx][group][key] = !data.days[dayIdx][group][key];
+            saveData();
+            renderContent();
+          });
         });
-      });
-    }
+      }
 
-    // ===== TRACKER CYCLING =====
-    function cycleTracker(idx) {
-      const states = ['none', 'fasted', 'missed'];
-      const current = states.indexOf(data.fastingTracker[idx]);
-      data.fastingTracker[idx] = states[(current + 1) % 3];
-      saveData();
+      // ===== TRACKER CYCLING =====
+      function cycleTracker(idx) {
+        const states = ["none", "fasted", "missed"];
+        const current = states.indexOf(data.fastingTracker[idx]);
+        data.fastingTracker[idx] = states[(current + 1) % 3];
+        saveData();
+        renderContent();
+      }
+
+      // ===== INIT =====
+      renderNav();
       renderContent();
-    }
-
-    // ===== INIT =====
-    renderNav();
-    renderContent();
-  </script>
-</body>
+    </script>
+  </body>
 </html>
