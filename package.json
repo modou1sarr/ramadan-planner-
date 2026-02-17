@@ -1,0 +1,12 @@
+{
+  "name": "ramadan-planner",
+  "version": "1.0.0",
+  "description": "Interactive Ramadan Planner - 30 Days of Special Worship",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
